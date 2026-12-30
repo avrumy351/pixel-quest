@@ -1,3 +1,1 @@
-india
-game
-schiff
+Player menu started with Start Game, Settings, and Exit buttons
